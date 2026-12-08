@@ -21,9 +21,10 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Refresh repos, activity and timestamp
+      - name: Refresh repos, activity, Hugging Face and timestamp
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          HF_USERNAME: oumayma03
         run: python scripts/update_readme.py "${{ github.repository_owner }}" README.md
 
       - name: Commit if changed

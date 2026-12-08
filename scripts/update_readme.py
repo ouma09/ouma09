@@ -91,6 +91,32 @@ def activity_section(user):
     return "\n".join(lines) or "_No recent public activity._"
 
 
+def hf_section(hf_user):
+    items = []
+    for kind, path, prefix in (("📊 Dataset", "datasets", "datasets/"), ("🧠 Model", "models", "")):
+        req = urllib.request.Request(
+            f"https://huggingface.co/api/{path}?author={hf_user}&full=true&limit=100",
+            headers={"User-Agent": "profile-readme-updater"},
+        )
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            for r in json.load(resp):
+                items.append((r.get("downloads", 0), r.get("likes", 0), kind, r["id"], prefix))
+    if not items:
+        return "_No public models or datasets yet._"
+    items.sort(reverse=True)
+    total = sum(i[0] for i in items)
+    lines = [
+        f"**{len(items)} public datasets and models · {total:,} downloads (last 30 days)**",
+        "",
+        "| Name | Type | ⬇️ Downloads | ❤️ |",
+        "|---|---|---|---|",
+    ]
+    for dl, likes, kind, rid, prefix in items[:8]:
+        name = rid.split("/", 1)[1]
+        lines.append(f"| [{name}](https://huggingface.co/{prefix}{rid}) | {kind} | {dl:,} | {likes} |")
+    return "\n".join(lines)
+
+
 def replace(text, name, content):
     pattern = re.compile(rf"(<!-- {name}:START -->)(.*?)(<!-- {name}:END -->)", re.S)
     if not pattern.search(text):
@@ -107,9 +133,19 @@ def main():
         text = f.read()
 
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-    text = replace(text, "REPOS", repos_section(user))
-    text = replace(text, "ACTIVITY", activity_section(user))
-    text = replace(text, "UPDATED", f"Auto-updated by GitHub Actions · last refresh {now}")
+    hf_user = os.environ.get("HF_USERNAME")
+    # Each section is optional: delete its markers from the README to drop it.
+    sections = {
+        "REPOS": lambda: repos_section(user),
+        "ACTIVITY": lambda: activity_section(user),
+        "HF": lambda: hf_section(hf_user) if hf_user else None,
+        "UPDATED": lambda: f"Auto-updated by GitHub Actions · last refresh {now}",
+    }
+    for name, build in sections.items():
+        if f"<!-- {name}:START -->" in text:
+            content = build()
+            if content is not None:
+                text = replace(text, name, content)
 
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write(text)
