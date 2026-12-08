@@ -50,7 +50,7 @@ I publish datasets and models for **Moroccan Darija and Arabic NLP**, and contri
 
 | Name | Type | ⬇️ Downloads | ❤️ |
 |---|---|---|---|
-| [MoDa-vision(Moroccan Dataset for Vision)](https://huggingface.co/datasets/oumayma03/MoDa-vision) | 📊 Dataset | 279 | 0 |
+| [MoDa-vision](https://huggingface.co/datasets/oumayma03/MoDa-vision) | 📊 Dataset | 279 | 0 |
 | [moroccan_memes](https://huggingface.co/datasets/oumayma03/moroccan_memes) | 📊 Dataset | 84 | 0 |
 | [moul_lmemes_dataset](https://huggingface.co/datasets/oumayma03/moul_lmemes_dataset) | 📊 Dataset | 83 | 1 |
 | [darija_bible](https://huggingface.co/datasets/oumayma03/darija_bible) | 📊 Dataset | 43 | 0 |
@@ -67,12 +67,12 @@ I publish datasets and models for **Moroccan Darija and Arabic NLP**, and contri
 <!-- REPOS:START -->
 | Project | Description | Language | ⭐ |
 |---|---|---|---|
+| [Sourcely](https://github.com/ouma09/Sourcely) | File search & RAG API: connects S3, R2, GCS and Supabase, then parses, OCRs and indexes documents for hybrid search and cited answers | Python | 0 |
 | [amiya-moroccan-darija](https://github.com/ouma09/amiya-moroccan-darija) | VarDial 2027 AMIYA shared task: fine-tuning LLMs for Moroccan Darija | Jupyter Notebook | 0 |
 | [agentcheck](https://github.com/ouma09/agentcheck) | Framework-agnostic evals for AI agents: outputs, tool-use trajectories, cost and safety. | Python | 0 |
 | [SpaceXAI_credits_distribution_tool](https://github.com/ouma09/SpaceXAI_credits_distribution_tool) | - | Python | 0 |
 | [spacexai-thumbnail-generator](https://github.com/ouma09/spacexai-thumbnail-generator) | Open-source SpaceXAI community thumbnail generator — light/dark, optical wordmark centering, social size presets | JavaScript | 1 |
 | [cursor-distribution-credits-tool](https://github.com/ouma09/cursor-distribution-credits-tool) | - | - | 0 |
-| [bible-scraping](https://github.com/ouma09/bible-scraping) | - | - | 0 |
 <!-- REPOS:END -->
 
 ## Contributions
@@ -86,6 +86,6 @@ I publish datasets and models for **Moroccan Darija and Arabic NLP**, and contri
 
 <p align="center"><sub>
 <!-- UPDATED:START -->
-Auto-updated by GitHub Actions · last refresh 2026-12-08 10:22 UTC
+Auto-updated by GitHub Actions · last refresh 2026-12-08 10:55 UTC
 <!-- UPDATED:END -->
 </sub></p>
