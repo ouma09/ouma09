@@ -12,7 +12,12 @@
 - 🌱 Learning **MLOps and building LLMs from scratch**
 - 🏆 Hackathons: **ThinkAI 2024**, **HackAI 2025**, **Build with AI 2026**
 - 💬 Ask me about **LLMs, RAG, AI agents, computer vision**
-- 📫 Reach me at **...**
+- 📫 Reach me at **[oessarhi@gmail.com](mailto:oessarhi@gmail.com)**
+
+<p>
+  <a href="https://huggingface.co/oumayma03"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
+  <a href="mailto:oessarhi@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ## ⭐ Featured projects
 
