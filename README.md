@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Oumayma Essarhi 👋</h1>
-<h3 align="center">AI Engineer · LLMs, AI agents & computer vision</h3>
+<h3 align="center">Data Scientist / AI Engineer · LLMs, AI agents & computer vision</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=ouma09&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
