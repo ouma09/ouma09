@@ -53,17 +53,6 @@
 | [bible-scraping](https://github.com/ouma09/bible-scraping) | - | - | 0 |
 <!-- REPOS:END -->
 
-## ⚡ Recent activity
-
-<!-- ACTIVITY:START -->
-1. 🔀 Merged PR [#2](https://github.com/ouma09/agentcheck/pull/2) in [ouma09/agentcheck](https://github.com/ouma09/agentcheck) <sub>2026-12-08</sub>
-2. 🔀 Opened PR [#2](https://github.com/ouma09/agentcheck/pull/2) in [ouma09/agentcheck](https://github.com/ouma09/agentcheck) <sub>2026-12-08</sub>
-3. 🔀 Merged PR [#1](https://github.com/ouma09/agentcheck/pull/1) in [ouma09/agentcheck](https://github.com/ouma09/agentcheck) <sub>2026-12-07</sub>
-4. 🔀 Opened PR [#1](https://github.com/ouma09/agentcheck/pull/1) in [ouma09/agentcheck](https://github.com/ouma09/agentcheck) <sub>2026-12-07</sub>
-5. ⭐ Starred [JHU-CLSP/al-qasida](https://github.com/JHU-CLSP/al-qasida) <sub>2026-12-01</sub>
-6. ⭐ Starred [zakaria-hamane/HEADROOM](https://github.com/zakaria-hamane/HEADROOM) <sub>2026-11-27</sub>
-<!-- ACTIVITY:END -->
-
 ## Contributions
 
 <picture>
