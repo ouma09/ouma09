@@ -49,7 +49,7 @@ I publish datasets and models for **Moroccan Darija and Arabic NLP**, and contri
 
 | Name | Type | ⬇️ Downloads | ❤️ |
 |---|---|---|---|
-| [MoDa-vision(Moroccan Dataset for Vision](https://huggingface.co/datasets/oumayma03/MoDa-vision) | 📊 Dataset | 279 | 0 |
+| [MoDa-vision(Moroccan Dataset for Vision)](https://huggingface.co/datasets/oumayma03/MoDa-vision) | 📊 Dataset | 279 | 0 |
 | [moroccan_memes](https://huggingface.co/datasets/oumayma03/moroccan_memes) | 📊 Dataset | 84 | 0 |
 | [moul_lmemes_dataset](https://huggingface.co/datasets/oumayma03/moul_lmemes_dataset) | 📊 Dataset | 83 | 1 |
 | [darija_bible](https://huggingface.co/datasets/oumayma03/darija_bible) | 📊 Dataset | 43 | 0 |
