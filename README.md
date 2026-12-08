@@ -37,16 +37,6 @@
   <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,js,html,css,java,docker,git,linux,vscode&perline=12" alt="tech stack" />
 </p>
 
-## GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ouma09&show_icons=true&hide_border=true&theme=transparent&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ouma09&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ouma09&hide_border=true&theme=transparent" alt="GitHub streak" />
-</p>
 
 ## 🤗 Open source on Hugging Face
 
@@ -59,7 +49,7 @@ I publish datasets and models for **Moroccan Darija and Arabic NLP**, and contri
 
 | Name | Type | ⬇️ Downloads | ❤️ |
 |---|---|---|---|
-| [MoDa-vision](https://huggingface.co/datasets/oumayma03/MoDa-vision) | 📊 Dataset | 279 | 0 |
+| [MoDa-vision(Moroccan Dataset for Vision](https://huggingface.co/datasets/oumayma03/MoDa-vision) | 📊 Dataset | 279 | 0 |
 | [moroccan_memes](https://huggingface.co/datasets/oumayma03/moroccan_memes) | 📊 Dataset | 84 | 0 |
 | [moul_lmemes_dataset](https://huggingface.co/datasets/oumayma03/moul_lmemes_dataset) | 📊 Dataset | 83 | 1 |
 | [darija_bible](https://huggingface.co/datasets/oumayma03/darija_bible) | 📊 Dataset | 43 | 0 |
