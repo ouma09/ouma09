@@ -26,6 +26,7 @@
 
 | Project | What it does |
 |---|---|
+| [Sourcely](https://github.com/ouma09/Sourcely) | File search & RAG API: connects S3, R2, GCS and Supabase, then parses, OCRs and indexes documents for hybrid search and cited answers |
 | [agentcheck](https://github.com/ouma09/agentcheck) | Framework-agnostic evals for AI agents: outputs, tool-use trajectories, cost and safety |
 | [amiya-moroccan-darija](https://github.com/ouma09/amiya-moroccan-darija) | VarDial 2027 AMIYA shared task: fine-tuning LLMs for Moroccan Darija |
 | [spacexai-thumbnail-generator](https://github.com/ouma09/spacexai-thumbnail-generator) | Open-source community thumbnail generator with light/dark themes and social size presets |
