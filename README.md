@@ -46,13 +46,13 @@ I publish datasets and models for **Moroccan Darija and Arabic NLP**, and contri
 [Mixed Arabic Datasets](https://huggingface.co/M-A-D) and [Cohere Labs Community](https://huggingface.co/CohereLabsCommunity) communities.
 
 <!-- HF:START -->
-**10 public datasets and models · 587 downloads (last 30 days)**
+**10 public datasets and models · 593 downloads (last 30 days)**
 
 | Name | Type | ⬇️ Downloads | ❤️ |
 |---|---|---|---|
-| [MoDa-vision](https://huggingface.co/datasets/oumayma03/MoDa-vision) | 📊 Dataset | 264 | 0 |
+| [MoDa-vision](https://huggingface.co/datasets/oumayma03/MoDa-vision) | 📊 Dataset | 269 | 0 |
 | [moroccan_memes](https://huggingface.co/datasets/oumayma03/moroccan_memes) | 📊 Dataset | 86 | 0 |
-| [moul_lmemes_dataset](https://huggingface.co/datasets/oumayma03/moul_lmemes_dataset) | 📊 Dataset | 84 | 1 |
+| [moul_lmemes_dataset](https://huggingface.co/datasets/oumayma03/moul_lmemes_dataset) | 📊 Dataset | 85 | 1 |
 | [darija_bible](https://huggingface.co/datasets/oumayma03/darija_bible) | 📊 Dataset | 47 | 0 |
 | [adaption-moroccan-darija-prompts-trilingual-codeswitch-chat-augmented](https://huggingface.co/datasets/oumayma03/adaption-moroccan-darija-prompts-trilingual-codeswitch-chat-augmented) | 📊 Dataset | 35 | 0 |
 | [Darija_LID_test](https://huggingface.co/datasets/oumayma03/Darija_LID_test) | 📊 Dataset | 22 | 0 |
@@ -86,6 +86,6 @@ I publish datasets and models for **Moroccan Darija and Arabic NLP**, and contri
 
 <p align="center"><sub>
 <!-- UPDATED:START -->
-Auto-updated by GitHub Actions · last refresh 2026-12-09 10:35 UTC
+Auto-updated by GitHub Actions · last refresh 2026-12-10 02:42 UTC
 <!-- UPDATED:END -->
 </sub></p>
