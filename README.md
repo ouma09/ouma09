@@ -86,6 +86,6 @@ I publish datasets and models for **Moroccan Darija and Arabic NLP**, and contri
 
 <p align="center"><sub>
 <!-- UPDATED:START -->
-Auto-updated by GitHub Actions · last refresh 2026-12-13 21:08 UTC
+Auto-updated by GitHub Actions · last refresh 2026-12-14 13:19 UTC
 <!-- UPDATED:END -->
 </sub></p>
