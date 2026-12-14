@@ -12,7 +12,7 @@
 - 🤗 I continuously contribute to **open source**, especially **Moroccan Darija & Arabic NLP** datasets and models on [Hugging Face](https://huggingface.co/oumayma03)
 - 🌱 Learning **MLOps and building LLMs from scratch**
 - 🏆 Hackathons: **ThinkAI 2024**, **HackAI 2025**, **Build with AI 2026**
-- 💬 Ask me about **LLMs, RAG, AI agents, computer vision**
+- 💬 Ask me about **LLMs, RAG, AI agents**
 - 📫 Reach me at **[oessarhi@gmail.com](mailto:oessarhi@gmail.com)**
 
 <p>
