@@ -46,18 +46,18 @@ I publish datasets and models for **Moroccan Darija and Arabic NLP**, and contri
 [Mixed Arabic Datasets](https://huggingface.co/M-A-D) and [Cohere Labs Community](https://huggingface.co/CohereLabsCommunity) communities.
 
 <!-- HF:START -->
-**10 public datasets and models · 676 downloads (last 30 days)**
+**10 public datasets and models · 756 downloads (last 30 days)**
 
 | Name | Type | ⬇️ Downloads | ❤️ |
 |---|---|---|---|
-| [MoDa-vision](https://huggingface.co/datasets/oumayma03/MoDa-vision) | 📊 Dataset | 311 | 0 |
-| [moul_lmemes_dataset](https://huggingface.co/datasets/oumayma03/moul_lmemes_dataset) | 📊 Dataset | 125 | 1 |
-| [moroccan_memes](https://huggingface.co/datasets/oumayma03/moroccan_memes) | 📊 Dataset | 88 | 0 |
-| [darija_bible](https://huggingface.co/datasets/oumayma03/darija_bible) | 📊 Dataset | 55 | 0 |
+| [MoDa-vision](https://huggingface.co/datasets/oumayma03/MoDa-vision) | 📊 Dataset | 321 | 0 |
+| [moul_lmemes_dataset](https://huggingface.co/datasets/oumayma03/moul_lmemes_dataset) | 📊 Dataset | 177 | 1 |
+| [moroccan_memes](https://huggingface.co/datasets/oumayma03/moroccan_memes) | 📊 Dataset | 100 | 0 |
+| [darija_bible](https://huggingface.co/datasets/oumayma03/darija_bible) | 📊 Dataset | 58 | 0 |
 | [adaption-moroccan-darija-prompts-trilingual-codeswitch-chat-augmented](https://huggingface.co/datasets/oumayma03/adaption-moroccan-darija-prompts-trilingual-codeswitch-chat-augmented) | 📊 Dataset | 28 | 0 |
 | [Darija_LID_test](https://huggingface.co/datasets/oumayma03/Darija_LID_test) | 📊 Dataset | 21 | 0 |
 | [darija_lid_dataset](https://huggingface.co/datasets/oumayma03/darija_lid_dataset) | 📊 Dataset | 17 | 0 |
-| [MoDa-vision-annotated](https://huggingface.co/datasets/oumayma03/MoDa-vision-annotated) | 📊 Dataset | 12 | 0 |
+| [MoDa-vision-annotated](https://huggingface.co/datasets/oumayma03/MoDa-vision-annotated) | 📊 Dataset | 13 | 0 |
 <!-- HF:END -->
 
 <p><a href="https://huggingface.co/oumayma03"><img src="https://img.shields.io/badge/See%20all%20on-Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="Hugging Face profile" /></a></p>
@@ -67,12 +67,12 @@ I publish datasets and models for **Moroccan Darija and Arabic NLP**, and contri
 <!-- REPOS:START -->
 | Project | Description | Language | ⭐ |
 |---|---|---|---|
+| [devfest-2026-gdg-kenitra](https://github.com/ouma09/devfest-2026-gdg-kenitra) | 7 days to a hackathon: an agent crew with Google ADK and Gemini (DevFest 2026, GDG Kenitra) | HTML | 0 |
 | [Sourcely](https://github.com/ouma09/Sourcely) | File search & RAG API: connects S3, R2, GCS and Supabase, then parses, OCRs and indexes documents for hybrid search and cited answers | Python | 0 |
 | [amiya-moroccan-darija](https://github.com/ouma09/amiya-moroccan-darija) | VarDial 2027 AMIYA shared task: fine-tuning LLMs for Moroccan Darija | Jupyter Notebook | 0 |
 | [agentcheck](https://github.com/ouma09/agentcheck) | Framework-agnostic evals for AI agents: outputs, tool-use trajectories, cost and safety. | Python | 0 |
 | [SpaceXAI_credits_distribution_tool](https://github.com/ouma09/SpaceXAI_credits_distribution_tool) | - | Python | 0 |
 | [spacexai-thumbnail-generator](https://github.com/ouma09/spacexai-thumbnail-generator) | Open-source SpaceXAI community thumbnail generator — light/dark, optical wordmark centering, social size presets | JavaScript | 1 |
-| [cursor-distribution-credits-tool](https://github.com/ouma09/cursor-distribution-credits-tool) | - | - | 0 |
 <!-- REPOS:END -->
 
 ## Contributions
@@ -86,6 +86,6 @@ I publish datasets and models for **Moroccan Darija and Arabic NLP**, and contri
 
 <p align="center"><sub>
 <!-- UPDATED:START -->
-Auto-updated by GitHub Actions · last refresh 2026-12-14 13:19 UTC
+Auto-updated by GitHub Actions · last refresh 2026-12-15 13:47 UTC
 <!-- UPDATED:END -->
 </sub></p>
