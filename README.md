@@ -46,18 +46,18 @@ I publish datasets and models for **Moroccan Darija and Arabic NLP**, and contri
 [Mixed Arabic Datasets](https://huggingface.co/M-A-D) and [Cohere Labs Community](https://huggingface.co/CohereLabsCommunity) communities.
 
 <!-- HF:START -->
-**10 public datasets and models · 756 downloads (last 30 days)**
+**10 public datasets and models · 864 downloads (last 30 days)**
 
 | Name | Type | ⬇️ Downloads | ❤️ |
 |---|---|---|---|
-| [MoDa-vision](https://huggingface.co/datasets/oumayma03/MoDa-vision) | 📊 Dataset | 321 | 0 |
-| [moul_lmemes_dataset](https://huggingface.co/datasets/oumayma03/moul_lmemes_dataset) | 📊 Dataset | 177 | 1 |
-| [moroccan_memes](https://huggingface.co/datasets/oumayma03/moroccan_memes) | 📊 Dataset | 100 | 0 |
-| [darija_bible](https://huggingface.co/datasets/oumayma03/darija_bible) | 📊 Dataset | 58 | 0 |
-| [adaption-moroccan-darija-prompts-trilingual-codeswitch-chat-augmented](https://huggingface.co/datasets/oumayma03/adaption-moroccan-darija-prompts-trilingual-codeswitch-chat-augmented) | 📊 Dataset | 28 | 0 |
+| [MoDa-vision](https://huggingface.co/datasets/oumayma03/MoDa-vision) | 📊 Dataset | 313 | 0 |
+| [moul_lmemes_dataset](https://huggingface.co/datasets/oumayma03/moul_lmemes_dataset) | 📊 Dataset | 179 | 1 |
+| [moroccan_memes](https://huggingface.co/datasets/oumayma03/moroccan_memes) | 📊 Dataset | 159 | 0 |
+| [darija_bible](https://huggingface.co/datasets/oumayma03/darija_bible) | 📊 Dataset | 108 | 0 |
+| [adaption-moroccan-darija-prompts-trilingual-codeswitch-chat-augmented](https://huggingface.co/datasets/oumayma03/adaption-moroccan-darija-prompts-trilingual-codeswitch-chat-augmented) | 📊 Dataset | 27 | 0 |
 | [Darija_LID_test](https://huggingface.co/datasets/oumayma03/Darija_LID_test) | 📊 Dataset | 21 | 0 |
-| [darija_lid_dataset](https://huggingface.co/datasets/oumayma03/darija_lid_dataset) | 📊 Dataset | 17 | 0 |
-| [MoDa-vision-annotated](https://huggingface.co/datasets/oumayma03/MoDa-vision-annotated) | 📊 Dataset | 13 | 0 |
+| [darija_lid_dataset](https://huggingface.co/datasets/oumayma03/darija_lid_dataset) | 📊 Dataset | 18 | 0 |
+| [MoDa-vision-annotated](https://huggingface.co/datasets/oumayma03/MoDa-vision-annotated) | 📊 Dataset | 17 | 0 |
 <!-- HF:END -->
 
 <p><a href="https://huggingface.co/oumayma03"><img src="https://img.shields.io/badge/See%20all%20on-Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="Hugging Face profile" /></a></p>
@@ -86,6 +86,6 @@ I publish datasets and models for **Moroccan Darija and Arabic NLP**, and contri
 
 <p align="center"><sub>
 <!-- UPDATED:START -->
-Auto-updated by GitHub Actions · last refresh 2026-12-16 08:25 UTC
+Auto-updated by GitHub Actions · last refresh 2026-12-16 20:54 UTC
 <!-- UPDATED:END -->
 </sub></p>
