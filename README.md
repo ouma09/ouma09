@@ -46,17 +46,17 @@ I publish datasets and models for **Moroccan Darija and Arabic NLP**, and contri
 [Mixed Arabic Datasets](https://huggingface.co/M-A-D) and [Cohere Labs Community](https://huggingface.co/CohereLabsCommunity) communities.
 
 <!-- HF:START -->
-**10 public datasets and models · 896 downloads (last 30 days)**
+**10 public datasets and models · 913 downloads (last 30 days)**
 
 | Name | Type | ⬇️ Downloads | ❤️ |
 |---|---|---|---|
-| [MoDa-vision](https://huggingface.co/datasets/oumayma03/MoDa-vision) | 📊 Dataset | 322 | 0 |
-| [moul_lmemes_dataset](https://huggingface.co/datasets/oumayma03/moul_lmemes_dataset) | 📊 Dataset | 181 | 1 |
-| [moroccan_memes](https://huggingface.co/datasets/oumayma03/moroccan_memes) | 📊 Dataset | 171 | 0 |
+| [MoDa-vision](https://huggingface.co/datasets/oumayma03/MoDa-vision) | 📊 Dataset | 335 | 0 |
+| [moul_lmemes_dataset](https://huggingface.co/datasets/oumayma03/moul_lmemes_dataset) | 📊 Dataset | 180 | 1 |
+| [moroccan_memes](https://huggingface.co/datasets/oumayma03/moroccan_memes) | 📊 Dataset | 176 | 0 |
 | [darija_bible](https://huggingface.co/datasets/oumayma03/darija_bible) | 📊 Dataset | 117 | 0 |
 | [adaption-moroccan-darija-prompts-trilingual-codeswitch-chat-augmented](https://huggingface.co/datasets/oumayma03/adaption-moroccan-darija-prompts-trilingual-codeswitch-chat-augmented) | 📊 Dataset | 29 | 0 |
-| [MoDa-vision-annotated](https://huggingface.co/datasets/oumayma03/MoDa-vision-annotated) | 📊 Dataset | 19 | 0 |
 | [darija_lid_dataset](https://huggingface.co/datasets/oumayma03/darija_lid_dataset) | 📊 Dataset | 18 | 0 |
+| [MoDa-vision-annotated](https://huggingface.co/datasets/oumayma03/MoDa-vision-annotated) | 📊 Dataset | 18 | 0 |
 | [Darija_LID_test](https://huggingface.co/datasets/oumayma03/Darija_LID_test) | 📊 Dataset | 16 | 0 |
 <!-- HF:END -->
 
@@ -86,6 +86,6 @@ I publish datasets and models for **Moroccan Darija and Arabic NLP**, and contri
 
 <p align="center"><sub>
 <!-- UPDATED:START -->
-Auto-updated by GitHub Actions · last refresh 2026-12-19 04:35 UTC
+Auto-updated by GitHub Actions · last refresh 2026-12-19 11:43 UTC
 <!-- UPDATED:END -->
 </sub></p>
