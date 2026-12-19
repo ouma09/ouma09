@@ -67,7 +67,7 @@ I publish datasets and models for **Moroccan Darija and Arabic NLP**, and contri
 <!-- REPOS:START -->
 | Project | Description | Language | ⭐ |
 |---|---|---|---|
-| [devfest-2026-gdg-kenitra](https://github.com/ouma09/devfest-2026-gdg-kenitra) | 7 days to a hackathon: an agent crew with Google ADK and Gemini (DevFest 2026, GDG Kenitra) | HTML | 0 |
+| [devfest-2026-gdg-kenitra](https://github.com/ouma09/devfest-2026-gdg-kenitra) | 7 days to a hackathon: an agent crew with Google ADK and Gemini (DevFest 2026, GDG Kenitra) | HTML | 1 |
 | [Sourcely](https://github.com/ouma09/Sourcely) | File search & RAG API: connects S3, R2, GCS and Supabase, then parses, OCRs and indexes documents for hybrid search and cited answers | Python | 0 |
 | [amiya-moroccan-darija](https://github.com/ouma09/amiya-moroccan-darija) | VarDial 2027 AMIYA shared task: fine-tuning LLMs for Moroccan Darija | Jupyter Notebook | 0 |
 | [agentcheck](https://github.com/ouma09/agentcheck) | Framework-agnostic evals for AI agents: outputs, tool-use trajectories, cost and safety. | Python | 0 |
@@ -86,6 +86,6 @@ I publish datasets and models for **Moroccan Darija and Arabic NLP**, and contri
 
 <p align="center"><sub>
 <!-- UPDATED:START -->
-Auto-updated by GitHub Actions · last refresh 2026-12-19 16:47 UTC
+Auto-updated by GitHub Actions · last refresh 2026-12-19 21:01 UTC
 <!-- UPDATED:END -->
 </sub></p>
