@@ -46,18 +46,18 @@ I publish datasets and models for **Moroccan Darija and Arabic NLP**, and contri
 [Mixed Arabic Datasets](https://huggingface.co/M-A-D) and [Cohere Labs Community](https://huggingface.co/CohereLabsCommunity) communities.
 
 <!-- HF:START -->
-**10 public datasets and models · 1,251 downloads (last 30 days)**
+**10 public datasets and models · 1,359 downloads (last 30 days)**
 
 | Name | Type | ⬇️ Downloads | ❤️ |
 |---|---|---|---|
-| [MoDa-vision](https://huggingface.co/datasets/oumayma03/MoDa-vision) | 📊 Dataset | 457 | 0 |
-| [moul_lmemes_dataset](https://huggingface.co/datasets/oumayma03/moul_lmemes_dataset) | 📊 Dataset | 354 | 1 |
+| [MoDa-vision](https://huggingface.co/datasets/oumayma03/MoDa-vision) | 📊 Dataset | 542 | 0 |
+| [moul_lmemes_dataset](https://huggingface.co/datasets/oumayma03/moul_lmemes_dataset) | 📊 Dataset | 371 | 1 |
 | [moroccan_memes](https://huggingface.co/datasets/oumayma03/moroccan_memes) | 📊 Dataset | 143 | 0 |
-| [darija_bible](https://huggingface.co/datasets/oumayma03/darija_bible) | 📊 Dataset | 132 | 0 |
+| [darija_bible](https://huggingface.co/datasets/oumayma03/darija_bible) | 📊 Dataset | 127 | 0 |
 | [adaption-moroccan-darija-prompts-trilingual-codeswitch-chat-augmented](https://huggingface.co/datasets/oumayma03/adaption-moroccan-darija-prompts-trilingual-codeswitch-chat-augmented) | 📊 Dataset | 40 | 0 |
-| [atlaset_test](https://huggingface.co/datasets/oumayma03/atlaset_test) | 📊 Dataset | 31 | 0 |
-| [darija_lid_dataset](https://huggingface.co/datasets/oumayma03/darija_lid_dataset) | 📊 Dataset | 28 | 0 |
-| [MoDa-vision-annotated](https://huggingface.co/datasets/oumayma03/MoDa-vision-annotated) | 📊 Dataset | 27 | 0 |
+| [atlaset_test](https://huggingface.co/datasets/oumayma03/atlaset_test) | 📊 Dataset | 36 | 0 |
+| [MoDa-vision-annotated](https://huggingface.co/datasets/oumayma03/MoDa-vision-annotated) | 📊 Dataset | 31 | 0 |
+| [darija_lid_dataset](https://huggingface.co/datasets/oumayma03/darija_lid_dataset) | 📊 Dataset | 30 | 0 |
 <!-- HF:END -->
 
 <p><a href="https://huggingface.co/oumayma03"><img src="https://img.shields.io/badge/See%20all%20on-Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="Hugging Face profile" /></a></p>
@@ -86,6 +86,6 @@ I publish datasets and models for **Moroccan Darija and Arabic NLP**, and contri
 
 <p align="center"><sub>
 <!-- UPDATED:START -->
-Auto-updated by GitHub Actions · last refresh 2026-12-30 13:54 UTC
+Auto-updated by GitHub Actions · last refresh 2026-12-30 23:54 UTC
 <!-- UPDATED:END -->
 </sub></p>
