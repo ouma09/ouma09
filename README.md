@@ -46,15 +46,15 @@ I publish datasets and models for **Moroccan Darija and Arabic NLP**, and contri
 [Mixed Arabic Datasets](https://huggingface.co/M-A-D) and [Cohere Labs Community](https://huggingface.co/CohereLabsCommunity) communities.
 
 <!-- HF:START -->
-**10 public datasets and models · 1,526 downloads (last 30 days)**
+**10 public datasets and models · 1,598 downloads (last 30 days)**
 
 | Name | Type | ⬇️ Downloads | ❤️ |
 |---|---|---|---|
-| [MoDa-vision](https://huggingface.co/datasets/oumayma03/MoDa-vision) | 📊 Dataset | 692 | 0 |
-| [moul_lmemes_dataset](https://huggingface.co/datasets/oumayma03/moul_lmemes_dataset) | 📊 Dataset | 371 | 1 |
+| [MoDa-vision](https://huggingface.co/datasets/oumayma03/MoDa-vision) | 📊 Dataset | 726 | 0 |
+| [moul_lmemes_dataset](https://huggingface.co/datasets/oumayma03/moul_lmemes_dataset) | 📊 Dataset | 375 | 1 |
+| [darija_bible](https://huggingface.co/datasets/oumayma03/darija_bible) | 📊 Dataset | 157 | 0 |
 | [moroccan_memes](https://huggingface.co/datasets/oumayma03/moroccan_memes) | 📊 Dataset | 146 | 0 |
-| [darija_bible](https://huggingface.co/datasets/oumayma03/darija_bible) | 📊 Dataset | 130 | 0 |
-| [adaption-moroccan-darija-prompts-trilingual-codeswitch-chat-augmented](https://huggingface.co/datasets/oumayma03/adaption-moroccan-darija-prompts-trilingual-codeswitch-chat-augmented) | 📊 Dataset | 43 | 0 |
+| [adaption-moroccan-darija-prompts-trilingual-codeswitch-chat-augmented](https://huggingface.co/datasets/oumayma03/adaption-moroccan-darija-prompts-trilingual-codeswitch-chat-augmented) | 📊 Dataset | 48 | 0 |
 | [atlaset_test](https://huggingface.co/datasets/oumayma03/atlaset_test) | 📊 Dataset | 37 | 0 |
 | [MoDa-vision-annotated](https://huggingface.co/datasets/oumayma03/MoDa-vision-annotated) | 📊 Dataset | 34 | 0 |
 | [darija_lid_dataset](https://huggingface.co/datasets/oumayma03/darija_lid_dataset) | 📊 Dataset | 32 | 0 |
@@ -86,6 +86,6 @@ I publish datasets and models for **Moroccan Darija and Arabic NLP**, and contri
 
 <p align="center"><sub>
 <!-- UPDATED:START -->
-Auto-updated by GitHub Actions · last refresh 2027-01-01 06:00 UTC
+Auto-updated by GitHub Actions · last refresh 2027-01-01 19:37 UTC
 <!-- UPDATED:END -->
 </sub></p>
